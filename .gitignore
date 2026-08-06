@@ -1,0 +1,6 @@
+# 用户运行时生成，不入库
+podcasts.json
+__pycache__/
+*.pyc
+xyz-config.json
+.DS_Store

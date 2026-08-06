@@ -1,0 +1,9 @@
+{
+  "name": "xiaoyuzhou-transcribe",
+  "description": "小宇宙播客转录：关注播客、查询最新单集、把某一期转录成带说话人标注的分层 Obsidian 笔记",
+  "version": "1.0.0",
+  "author": { "name": "muoguiStark" },
+  "license": "MIT",
+  "keywords": ["podcast", "xiaoyuzhou", "transcribe", "asr", "obsidian"],
+  "skills": ["."]
+}

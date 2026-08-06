@@ -1,0 +1,11 @@
+{
+  "vault": "~/Obsidian/YourVault",
+  "workdir": "~/.local/share/xiaoyuzhou-transcribe",
+  "podcasts_file": null,
+  "dashscope_base_url": "https://YOUR-WORKSPACE.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+  "chunk_seconds": 120,
+  "asr_model": "qwen3-asr-flash",
+  "request_timeout": 180,
+  "max_retries": 3,
+  "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
+}
