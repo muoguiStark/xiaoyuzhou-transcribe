@@ -102,7 +102,7 @@ little_universe/
 
 | 配置 | 默认值 | 环境变量覆盖 |
 |---|---|---|
-| `vault` | 你的 Obsidian 路径 | `XIAOYUZHOU_VAULT` |
+| `vault` | 笔记保存目录（用户自定） | `XIAOYUZHOU_VAULT` |
 | `workdir` | `~/.local/share/xiaoyuzhou-transcribe` | `XIAOYUZHOU_WORKDIR` |
 | `dashscope_base_url` | 百炼 OpenAI 兼容端点 | `DASHSCOPE_BASE_URL` |
 | `chunk_seconds` | `120`（ASR 单次时长上限） | `XIAOYUZHOU_CHUNK_SECONDS` |
