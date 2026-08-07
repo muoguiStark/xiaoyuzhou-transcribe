@@ -32,7 +32,7 @@ python3 scripts/selfcheck.py
 
 | 键 | 默认值 | 环境变量覆盖 |
 |---|---|---|
-| `vault` | 你的 Obsidian vault 路径（如 `~/Obsidian/YourVault`） | `XIAOYUZHOU_VAULT` |
+| `vault` | 笔记保存目录，完全由用户指定（任意路径，脚本自动建 `little_universe/`） | `XIAOYUZHOU_VAULT` |
 | `workdir` | `~/.local/share/xiaoyuzhou-transcribe` | `XIAOYUZHOU_WORKDIR` |
 | `dashscope_base_url` | 百炼 OpenAI 兼容端点 | `DASHSCOPE_BASE_URL` |
 | `chunk_seconds` | `120`（ASR 单次时长上限） | `XIAOYUZHOU_CHUNK_SECONDS` |

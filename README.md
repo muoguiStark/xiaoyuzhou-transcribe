@@ -59,10 +59,12 @@ export DASHSCOPE_API_KEY=sk-你的key
 
 ```json
 {
-  "vault": "~/Obsidian/YourVault",                    // ← 改成你的 Obsidian vault 路径
+  "vault": "~/PodcastNotes",                          // ← 笔记保存路径，完全由你指定（任意目录，不限于 Obsidian）
   "dashscope_base_url": "https://YOUR-WORKSPACE.cn-beijing.maas.aliyuncs.com/compatible-mode/v1"  // ← 改成你的百炼工作空间
 }
 ```
+
+`vault` 就是你想要保存转录笔记的目录——可以是 Obsidian vault、任何文件夹，甚至空目录（脚本会自动创建 `little_universe/` 结构）。`dashscope_base_url` 需要改成你在阿里云百炼控制台看到的**工作空间**专属地址（`https://{你的工作空间ID}.cn-beijing.maas.aliyuncs.com/compatible-mode/v1`）。
 
 > 也可以不改文件，用环境变量覆盖：`export XIAOYUZHOU_VAULT=...` 和 `export DASHSCOPE_BASE_URL=...`
 
