@@ -1,6 +1,6 @@
 # 小宇宙播客转录（xiaoyuzhou-transcribe）
 
-把你的小宇宙播客变成可检索、可复习的 Obsidian 笔记——自动完成**下载 → 转写 → 说话人标注 → 分层笔记落库**。
+把你的小宇宙播客变成可检索、可复习的 Markdown 笔记（保存路径由你指定）——自动完成**下载 → 转写 → 说话人标注 → 分层笔记落库**。
 
 支持任何 SKILL.md 兼容的 AI agent 框架（Claude Code / Codex / Cursor 等）。脚本仅依赖 python3 标准库，转录调用阿里云百炼 OpenAI 兼容接口。
 
