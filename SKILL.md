@@ -36,7 +36,7 @@ python3 scripts/selfcheck.py
 | `workdir` | `~/.local/share/xiaoyuzhou-transcribe` | `XIAOYUZHOU_WORKDIR` |
 | `dashscope_base_url` | 百炼 OpenAI 兼容端点 | `DASHSCOPE_BASE_URL` |
 | `chunk_seconds` | `120`（ASR 单次时长上限） | `XIAOYUZHOU_CHUNK_SECONDS` |
-| `asr_model` | `qwen3-asr-flash` | `XIAOYUZHOU_ASR_MODEL` |
+| `asr_model` | ASR 模型，由用户指定（默认 `qwen3-asr-flash`，要求端点支持 OpenAI 兼容音频转写） | `XIAOYUZHOU_ASR_MODEL` |
 
 换机器部署：复制本 skill 目录到目标机器的 `~/.claude/skills/`（或对应框架的 skills 目录），用环境变量覆盖 vault 路径与 base_url 即可，无需改 skill 文件。
 换 ASR 模型：设置 `XIAOYUZHOU_ASR_MODEL`。注意不同模型的单次音频时长上限可能不同，换模型后先用小段验证（`--max-segments 1`）。

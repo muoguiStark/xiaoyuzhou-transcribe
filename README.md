@@ -53,20 +53,23 @@ export DASHSCOPE_API_KEY=sk-你的key
 
 建议写进 shell 配置（`~/.zshrc` / `~/.bashrc` / 系统环境变量）。**Key 只存在环境变量里，不写入任何文件**。
 
-### 3. 编辑 config.json（两处个性化配置）
+### 3. 编辑 config.json（个性化配置，全部由你指定）
 
-打开 `config.json`，修改：
+打开 `config.json`，按你的情况修改：
 
 ```json
 {
   "vault": "~/PodcastNotes",                          // ← 笔记保存路径，完全由你指定（任意目录，不限于 Obsidian）
-  "dashscope_base_url": "https://YOUR-WORKSPACE.cn-beijing.maas.aliyuncs.com/compatible-mode/v1"  // ← 改成你的百炼工作空间
+  "dashscope_base_url": "https://YOUR-WORKSPACE.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",  // ← 你的百炼工作空间
+  "asr_model": "qwen3-asr-flash"                      // ← ASR 模型，由你指定（见下）
 }
 ```
 
-`vault` 就是你想要保存转录笔记的目录——可以是 Obsidian vault、任何文件夹，甚至空目录（脚本会自动创建 `little_universe/` 结构）。`dashscope_base_url` 需要改成你在阿里云百炼控制台看到的**工作空间**专属地址（`https://{你的工作空间ID}.cn-beijing.maas.aliyuncs.com/compatible-mode/v1`）。
+- **`vault`**：你想保存转录笔记的目录——可以是 Obsidian vault、任何文件夹，甚至空目录（脚本会自动创建 `little_universe/` 结构）。
+- **`dashscope_base_url`**：你在阿里云百炼控制台看到的**工作空间**专属地址（`https://{你的工作空间ID}.cn-beijing.maas.aliyuncs.com/compatible-mode/v1`）。
+- **`asr_model`**：语音识别模型，完全由你选择——只要你的 API 端点支持 OpenAI 兼容的音频转写即可（默认 `qwen3-asr-flash` 实测可用；也可以用 `qwen3-asr-flash-realtime`、`fun-asr-flash` 等）。**注意**：不同模型的单次音频时长上限可能不同，换模型后先用 `--max-segments 1` 验证。
 
-> 也可以不改文件，用环境变量覆盖：`export XIAOYUZHOU_VAULT=...` 和 `export DASHSCOPE_BASE_URL=...`
+> 也可以不改文件，用环境变量覆盖：`export XIAOYUZHOU_VAULT=...`、`export DASHSCOPE_BASE_URL=...`、`export XIAOYUZHOU_ASR_MODEL=...`
 
 ### 4. 运行自检，确认全绿
 
@@ -106,7 +109,7 @@ little_universe/
 | `workdir` | `~/.local/share/xiaoyuzhou-transcribe` | `XIAOYUZHOU_WORKDIR` |
 | `dashscope_base_url` | 百炼 OpenAI 兼容端点 | `DASHSCOPE_BASE_URL` |
 | `chunk_seconds` | `120`（ASR 单次时长上限） | `XIAOYUZHOU_CHUNK_SECONDS` |
-| `asr_model` | `qwen3-asr-flash` | `XIAOYUZHOU_ASR_MODEL` |
+| `asr_model` | ASR 模型（默认 `qwen3-asr-flash`，由用户指定） | `XIAOYUZHOU_ASR_MODEL` |
 
 ## 常见问题
 
